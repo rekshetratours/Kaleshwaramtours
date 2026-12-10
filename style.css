@@ -594,3 +594,8 @@ footer ul.ql li{white-space:nowrap;}
   .nav-inner .nav-links{display:flex; flex-wrap:wrap; justify-content:center; gap:8px 16px; font-size:.9rem;}
   .nav-inner .nav-links a.nav-puja{padding:6px 12px;}
 }
+
+/* two yatra buttons under the Rekshetra Tours name */
+.nav-inner .yatra-row{display:flex; flex-wrap:wrap; justify-content:center; gap:8px; padding:0 10px; margin:2px 0 10px;}
+.nav-inner .yatra-row a{background:var(--maroon); color:#fff; padding:7px 14px; border-radius:18px; font-weight:700; font-size:.9rem; text-decoration:none;}
+@media (max-width:720px){ .nav-inner{flex-direction:column; align-items:center;} .nav-inner .yatra-row{margin-top:10px;} }
